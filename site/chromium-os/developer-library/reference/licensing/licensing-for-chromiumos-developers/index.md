@@ -30,7 +30,7 @@ copyright attribution, which is required by the BSD and MIT style licenses.
 Later, during creation of the ChromeOS image, `licenses.py` will be invoked with
 `--output` argument to use the generated `license.json` files to create the
 final HTML page, which will be compressed and put under
-/opt/google/chrome/resources/about_os_credits.html.gz on the generated image.
+`/opt/google/chrome/resources/` on the generated image.
 
 Read the comments at the top of licenses.py for more instructions.
 
