@@ -49,8 +49,6 @@ associated with your email address in order to use the bug system.
 *   If a bug can be [reduced to a simplified
             test](/system/errors/NodeNotFound), then create a simplified test
             and attach it to the bug.
-*   Additional [Bug Reporting Guidlines for the Mac & Linux
-            builds](/for-testers/bug-reporting-guidlines-for-the-mac-linux-builds).
 *   Additional Guidelines for [Reporting Security
             Bugs](/Home/chromium-security/reporting-security-bugs).
 
