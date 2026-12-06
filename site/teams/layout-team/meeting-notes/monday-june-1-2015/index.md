@@ -117,7 +117,7 @@ was discussed. We agreed that the first step is to define (and over
 
 time refine) an API for interacting with layout. Meeting notes at
 
-https://www.chromium.org/blink/layout-team/meeting-notes/may-28-2015
+https://www.chromium.org/teams/layout-team/meeting-notes/may-28-2015
 
 - Wrote up a document outlining the plan, sent out to blink-dev.
 

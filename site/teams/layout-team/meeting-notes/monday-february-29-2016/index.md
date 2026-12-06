@@ -11,7 +11,7 @@ title: Monday, February 29, 2016
 ---
 
 The layout team is a long-term team that owns the layout code in blink.
-See <https://www.chromium.org/blink/layout-team> for more information.
+See <https://www.chromium.org/teams/layout-team> for more information.
 Updates since last meeting (on Tuesday, February 22nd):
 Scrolling (skobes)
 - Last week, figured out that scroll anchoring is super broken. Working

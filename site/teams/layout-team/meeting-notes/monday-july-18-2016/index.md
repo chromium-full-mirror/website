@@ -96,4 +96,4 @@ Logistics:
 2:
 <https://groups.google.com/a/chromium.org/forum/#!topic/blink-dev/TbuxbOtyZvk>
 3: <https://drafts.css-houdini.org/css-layout-api/>
-4: <https://www.chromium.org/blink/layout-team/bug-triage>
+4: <https://www.chromium.org/teams/layout-team/bug-triage>

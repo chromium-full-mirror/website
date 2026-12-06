@@ -12,11 +12,11 @@ title: 'Thursday, June 4, 2015: Mid-Q2 OKR Check-in'
 
 Attendees: eae, cbiesinger, dsinclair, jchaffraix, nduca, skobes, szager
 
-Q2 OKRs: <https://www.chromium.org/blink/layout-team/okrs/2015q2> (updated
+Q2 OKRs: <https://www.chromium.org/teams/layout-team/okrs/2015q2> (updated
 
 with latest status, as is overview at team landing page
 
-<https://www.chromium.org/blink/layout-team/>)
+<https://www.chromium.org/teams/layout-team/>)
 
 Q2 Mid-quarter check-in
 
@@ -248,7 +248,7 @@ for the next quarter or two.
 
 &lt;eae&gt; We have a big list of our backlog and potential projects at
 
-<https://www.chromium.org/blink/layout-team/potential-projects>, please
+<https://www.chromium.org/teams/layout-team/potential-projects>, please
 
 add projects and tasks you think are missing and see what you think we
 

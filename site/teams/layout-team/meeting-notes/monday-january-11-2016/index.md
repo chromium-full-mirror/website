@@ -12,7 +12,7 @@ title: Monday, January 11, 2016
 
 The layout team is a long-term team that owns the layout code in blink.
 
-See https://www.chromium.org/blink/layout-team for more information.
+See https://www.chromium.org/teams/layout-team for more information.
 Updates since last meeting (on Monday, January 4th):
 Scrolling (skobes, szager) \[crbug.com/417782\]
 - Launched smooth scrolling! Top user request for year and one of our
