@@ -13,14 +13,11 @@
 # limitations under the License.
 """Generic collection of functions and objects used by different scripts."""
 
-import dataclasses
 import multiprocessing
 import os
-import queue
 import shutil
 import sys
 import time
-import urllib.parse
 
 # The absolute path to the top of the repo.
 REPO_DIR = os.path.abspath(os.path.dirname(os.path.dirname(__file__)))

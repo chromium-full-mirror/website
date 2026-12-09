@@ -22,9 +22,9 @@ for path in os.environ['PATH'].split(os.path.pathsep):
     if path.endswith('depot_tools') and path not in sys.path:
         sys.path.insert(0, path)
 
-import upload_to_google_storage
+import upload_to_google_storage  # noqa: E402
 
-import common
+import common  # noqa: E402
 
 
 def main():

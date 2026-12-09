@@ -2,13 +2,12 @@
 # Use of this source code is governed by a BSD-style license that can be
 # found in the LICENSE file.
 
-import logging, os, subprocess, tempfile, time
+import logging
 
 from autotest_lib.client.common_lib import error
 from autotest_lib.server import autotest
 from autotest_lib.server import hosts
 from autotest_lib.server import test
-from autotest_lib.server import utils
 
 
 class power_MyBacklightTest(test.test):
@@ -39,7 +38,7 @@ class power_MyBacklightTest(test.test):
         return int(result.stdout.rstrip())
 
     def _set_brightness_percent(self, brightness=100):
-        result = self._client_cmd(
+        result = self._client_cmd(  # noqa: F841
             'backlight_tool --set_brightness_percent %d' % brightness
         )
 

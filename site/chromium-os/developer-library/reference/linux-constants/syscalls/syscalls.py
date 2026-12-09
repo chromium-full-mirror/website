@@ -23,8 +23,7 @@ THIS_DIR = THIS_FILE.parent
 
 sys.path.insert(0, str(THIS_DIR.parent))
 
-# pylint: disable=import-error,wrong-import-position
-import constants
+import constants  # noqa: E402
 
 
 # The C library header to find symbols.
